@@ -90,12 +90,12 @@ This model can be used for:
 
 ## 📂 Project Structure
 
-gold-price-forecast/
+```gold-price-forecast/
 │
 ├── Gold_Price.ipynb # Jupyter Notebook with ARIMA model
 ├── README.md # Project documentation
 └── requirements.txt # Required Python packages
-
+```
 ## Installation
 
 1️⃣ Clone the repository
