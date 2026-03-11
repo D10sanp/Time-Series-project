@@ -1,109 +1,100 @@
-🟡 Gold Price Forecasting using ARIMA
-📌 Project Overview
+# 🟡 Gold Price Forecasting using ARIMA
 
-Gold is one of the most valuable commodities traded in global financial markets. Its price fluctuates due to several factors such as inflation, economic conditions, interest rates, and geopolitical events.
+## 📌 Project Overview
 
-This project focuses on forecasting future gold prices using historical data through a time series forecasting technique called Autoregressive Integrated Moving Average.
+Gold is one of the most valuable commodities traded in global financial markets. Its price fluctuates due to several factors such as inflation, economic conditions, interest rates, and geopolitical events.  
 
-The goal is to analyze past gold price trends and build a model that can predict future gold prices.
+This project focuses on **forecasting future gold prices** using historical data through a **time series forecasting technique called Autoregressive Integrated Moving Average (ARIMA)**.  
 
-📊 Dataset
+The goal is to **analyze past gold price trends** and build a model that can predict **future gold prices**.
 
-The dataset used in this project contains historical gold prices recorded monthly in USD.
+---
 
-Dataset Source:
-https://github.com/datasets/gold-prices
+## 📊 Dataset
 
-Dataset Columns
-Column	Description
-Date	Date of gold price record
-Price	Gold price in USD
-⚙️ Technologies Used
+The dataset used in this project contains **historical gold prices recorded monthly in USD**.  
 
-Python
+**Dataset Source:** [Gold Prices Dataset](https://github.com/datasets/gold-prices)
 
-Pandas
+**Dataset Columns:**
 
-NumPy
+| Column | Description |
+|--------|-------------|
+| Date   | Date of gold price record |
+| Price  | Gold price in USD |
 
-Matplotlib
+## ⚙️ Technologies Used
 
-Statsmodels
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Statsmodels
+- Scikit-learn
 
-Scikit-learn
-
-📈 Project Workflow
+## 📈 Project Workflow
 
 The project follows these steps:
 
-1️⃣ Data Collection
+- **1️⃣ Data Collection**
+  - Load the historical gold price dataset from an online source.
 
-Load the historical gold price dataset from an online source.
+- **2️⃣ Data Preprocessing**
+  - Convert `Date` column to datetime.
+  - Set date as index.
+  - Select `Price` column.
 
-2️⃣ Data Preprocessing
+- **3️⃣ Data Visualization**
+  - Visualize the gold price trend over time.
 
-Convert date column to datetime
+- **4️⃣ Train-Test Split**
+  - Split the dataset into training and testing sets.
 
-Set date as index
+- **5️⃣ Model Building**
+  - Build a time series forecasting model using **ARIMA**.
 
-Select price column
+- **6️⃣ Model Evaluation**
+  - Evaluate model performance using **Root Mean Squared Error (RMSE)**.
 
-3️⃣ Data Visualization
+- **7️⃣ Forecasting**
+  - Predict future gold prices using the trained ARIMA model.
 
-Visualize the gold price trend over time.
+## 📊 Visualization
 
-4️⃣ Train-Test Split
+The project generates the following visualizations:
 
-Split the dataset into training and testing sets.
+- Historical gold price trend
+- Actual vs Predicted gold prices
+- Forecasted future prices
 
-5️⃣ Model Building
+---
 
-Build a time series forecasting model using ARIMA.
-
-6️⃣ Model Evaluation
-
-Evaluate model performance using Root Mean Squared Error (RMSE).
-
-7️⃣ Forecasting
-
-Predict future gold prices using the trained ARIMA model.
-
-📊 Visualization
-
-The project generates the following visualization:
-
-Historical gold price trend
-
-Actual vs Predicted gold prices
-
-Forecasted future prices
-
-📈 Model Performance
+## 📈 Model Performance
 
 Model evaluation is performed using:
 
-RMSE (Root Mean Squared Error)
+- **RMSE (Root Mean Squared Error)**
+  - Lower RMSE indicates better prediction performance.
 
-Lower RMSE indicates better prediction performance.
+---
 
-🚀 Results
+## 🚀 Results
 
-The ARIMA model successfully captures the historical trend in gold prices and generates future forecasts.
+The ARIMA model successfully captures the historical trend in gold prices and generates future forecasts.  
 
 This model can be used for:
 
-Financial analysis
+- Financial analysis
+- Commodity price forecasting
+- Investment strategy insights
 
-Commodity price forecasting
+## 📂 Project Structure
 
-Investment strategy insights
-
-📂 Project Structure
 gold-price-forecast/
 │
-├── Gold_Price_ARIMA.ipynb
-├── README.md
-└── requirements.txt
+├── Gold_Price.ipynb # Jupyter Notebook with ARIMA model
+├── README.md # Project documentation
+└── requirements.txt # Required Python packages
 
 ## Installation
 
@@ -122,26 +113,23 @@ gold-price-forecast/
 
 Open the notebook in Jupyter Notebook or Google Colab and execute all cells.
 
-🎯 Skills Demonstrated
+## 🎯 Skills Demonstrated
 
 This project demonstrates:
 
-Time Series Analysis
+- Time Series Analysis
+- Data Preprocessing
+- Forecasting Models
+- Data Visualization
+- Machine Learning Workflow
 
-Data Preprocessing
+---
 
-Forecasting Models
+## 🔮 Future Improvements
 
-Data Visualization
+Potential improvements for this project:
 
-Machine Learning Workflow
-
-🔮 Future Improvements
-
-Hyperparameter tuning for ARIMA
-
-Use advanced models like Long Short-Term Memory
-
-Deploy forecasting model as a web app
-
-Add real-time gold price data
+- Hyperparameter tuning for ARIMA
+- Use advanced models like **Long Short-Term Memory (LSTM)**
+- Deploy forecasting model as a web app
+- Add real-time gold price data
